@@ -58,7 +58,7 @@ MINIMUM_SCORE = 2
 class Header:
     __slots__ = ("at", "raw")
 
-    def __init__(self, at: int, raw: bytes) -> None:
+    def __init__(self, at: int, raw: bytes | bytearray) -> None:
         self.at = at
         self.raw = bytes(raw)
 
